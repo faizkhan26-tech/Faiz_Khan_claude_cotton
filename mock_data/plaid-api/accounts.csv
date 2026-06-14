@@ -1,0 +1,3 @@
+account_id,name,official_name,mask,type,subtype,available,current,limit,iso_currency_code
+acc_chk_001,Heritage Checking,Heritage Community Bank Personal Checking,4412,depository,checking,8420.55,8612.10,,USD
+acc_sav_001,Heritage Savings,Heritage Community Bank Personal Savings,7790,depository,savings,34180.00,34180.00,,USD

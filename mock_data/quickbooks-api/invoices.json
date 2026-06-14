@@ -1,0 +1,314 @@
+[
+  {
+    "Id": "5001",
+    "DocNumber": "INV-2026-0714",
+    "TxnDate": "2026-07-14",
+    "DueDate": "2026-07-28",
+    "CustomerRef": { "value": "1", "name": "Marsh & Tilden LLP" },
+    "Line": [
+      {
+        "Amount": 620.00,
+        "Description": "Deposition transcript - certified copy, 124 pages",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 620.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5002",
+    "DocNumber": "INV-2026-0822",
+    "TxnDate": "2026-08-22",
+    "DueDate": "2026-09-05",
+    "CustomerRef": { "value": "3", "name": "Caldwell County Circuit Court" },
+    "Line": [
+      {
+        "Amount": 540.00,
+        "Description": "Court deposition transcript - certified, 108 pages",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 540.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5003",
+    "DocNumber": "INV-2026-0926",
+    "TxnDate": "2026-09-26",
+    "DueDate": "2026-10-10",
+    "CustomerRef": { "value": "1", "name": "Marsh & Tilden LLP" },
+    "Line": [
+      {
+        "Amount": 590.00,
+        "Description": "Deposition transcript - certified copy, 118 pages",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 590.00,
+    "Balance": 590.00,
+    "Status": "Open"
+  },
+  {
+    "Id": "5004",
+    "DocNumber": "INV-2026-0911R",
+    "TxnDate": "2026-09-11",
+    "DueDate": "2026-09-25",
+    "CustomerRef": { "value": "4", "name": "Halloran & Voss LLP" },
+    "Line": [
+      {
+        "Amount": 760.00,
+        "Description": "Deposition transcript - certified, 152 pages. Corrected page count and rate.",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 760.00,
+    "Balance": 760.00,
+    "Status": "Open",
+    "PrivateNote": "Corrected and reissued 2026-09-11. Replaces INV-2026-0903."
+  },
+  {
+    "Id": "5005",
+    "DocNumber": "INV-2026-0903",
+    "TxnDate": "2026-09-03",
+    "DueDate": "2026-09-17",
+    "CustomerRef": { "value": "4", "name": "Halloran & Voss LLP" },
+    "Line": [
+      {
+        "Amount": 675.00,
+        "Description": "Deposition transcript - certified, draft page count",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 675.00,
+    "Balance": 0.00,
+    "Status": "Voided",
+    "PrivateNote": "Voided. Superseded by INV-2026-0911R."
+  },
+  {
+    "Id": "5006",
+    "DocNumber": "INV-2026-0714-R",
+    "TxnDate": "2026-07-14",
+    "DueDate": "2026-07-28",
+    "CustomerRef": { "value": "1", "name": "Marsh & Tilden LLP" },
+    "Line": [
+      {
+        "Amount": 620.00,
+        "Description": "Deposition transcript - certified copy, 124 pages. Reprint for firm records.",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 620.00,
+    "Balance": 0.00,
+    "Status": "Paid",
+    "PrivateNote": "Reprint of INV-2026-0714 for firm records."
+  },
+  {
+    "Id": "5007",
+    "DocNumber": "INV-2026-0418",
+    "TxnDate": "2026-04-18",
+    "DueDate": "2026-05-02",
+    "CustomerRef": { "value": "6", "name": "Whitfield & Barr LLP" },
+    "Line": [
+      {
+        "Amount": 640.00,
+        "Description": "Deposition transcript - certified copy, 128 pages",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 640.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5008",
+    "DocNumber": "INV-2026-0509",
+    "TxnDate": "2026-05-09",
+    "DueDate": "2026-05-23",
+    "CustomerRef": { "value": "7", "name": "Sutter & Klein LLP" },
+    "Line": [
+      {
+        "Amount": 710.00,
+        "Description": "Deposition transcript - certified copy, 142 pages",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 710.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5009",
+    "DocNumber": "INV-2026-0620",
+    "TxnDate": "2026-06-20",
+    "DueDate": "2026-07-04",
+    "CustomerRef": { "value": "8", "name": "Ramsey County Circuit Court" },
+    "Line": [
+      {
+        "Amount": 505.00,
+        "Description": "Court deposition transcript - certified, 101 pages",
+        "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } }
+      }
+    ],
+    "TotalAmt": 505.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5010",
+    "DocNumber": "INV-2026-0709",
+    "TxnDate": "2026-07-09",
+    "DueDate": "2026-07-23",
+    "CustomerRef": { "value": "9", "name": "Sterling & Park LLP" },
+    "Line": [
+      { "Amount": 480.00, "Description": "Deposition transcript - certified copy, 96 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 480.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5011",
+    "DocNumber": "INV-2026-0728",
+    "TxnDate": "2026-07-28",
+    "DueDate": "2026-08-11",
+    "CustomerRef": { "value": "10", "name": "Okonkwo Legal Group" },
+    "Line": [
+      { "Amount": 560.00, "Description": "Deposition transcript - certified copy, 112 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 560.00,
+    "Balance": 560.00,
+    "Status": "Open"
+  },
+  {
+    "Id": "5012",
+    "DocNumber": "INV-2026-0806",
+    "TxnDate": "2026-08-06",
+    "DueDate": "2026-08-20",
+    "CustomerRef": { "value": "11", "name": "Beaumont County Circuit Court" },
+    "Line": [
+      { "Amount": 430.00, "Description": "Court deposition transcript - certified, 86 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 430.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5013",
+    "DocNumber": "INV-2026-0819",
+    "TxnDate": "2026-08-19",
+    "DueDate": "2026-09-02",
+    "CustomerRef": { "value": "12", "name": "Ferraro & Tan LLP" },
+    "Line": [
+      { "Amount": 615.00, "Description": "Deposition transcript - certified copy, 123 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 615.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5014",
+    "DocNumber": "INV-2026-0902",
+    "TxnDate": "2026-09-02",
+    "DueDate": "2026-09-16",
+    "CustomerRef": { "value": "13", "name": "Delgado Mediation Services" },
+    "Line": [
+      { "Amount": 525.00, "Description": "Mediation session transcript - certified, 105 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 525.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5015",
+    "DocNumber": "INV-2026-0915",
+    "TxnDate": "2026-09-15",
+    "DueDate": "2026-09-29",
+    "CustomerRef": { "value": "14", "name": "Ashby & Crane LLP" },
+    "Line": [
+      { "Amount": 700.00, "Description": "Deposition transcript - certified copy, 140 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 700.00,
+    "Balance": 700.00,
+    "Status": "Open"
+  },
+  {
+    "Id": "5016",
+    "DocNumber": "INV-2026-0717",
+    "TxnDate": "2026-07-17",
+    "DueDate": "2026-07-31",
+    "CustomerRef": { "value": "10", "name": "Okonkwo Legal Group" },
+    "Line": [
+      { "Amount": 645.00, "Description": "Deposition transcript - certified copy, 129 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 645.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5017",
+    "DocNumber": "INV-2026-0811",
+    "TxnDate": "2026-08-11",
+    "DueDate": "2026-08-25",
+    "CustomerRef": { "value": "9", "name": "Sterling & Park LLP" },
+    "Line": [
+      { "Amount": 510.00, "Description": "Deposition transcript - certified copy, 102 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 510.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5018",
+    "DocNumber": "INV-2026-0828",
+    "TxnDate": "2026-08-28",
+    "DueDate": "2026-09-11",
+    "CustomerRef": { "value": "12", "name": "Ferraro & Tan LLP" },
+    "Line": [
+      { "Amount": 580.00, "Description": "Deposition transcript - certified copy, 116 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 580.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5019",
+    "DocNumber": "INV-2026-0908",
+    "TxnDate": "2026-09-08",
+    "DueDate": "2026-09-22",
+    "CustomerRef": { "value": "13", "name": "Delgado Mediation Services" },
+    "Line": [
+      { "Amount": 470.00, "Description": "Mediation session transcript - certified, 94 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 470.00,
+    "Balance": 0.00,
+    "Status": "Paid"
+  },
+  {
+    "Id": "5020",
+    "DocNumber": "INV-2026-0919",
+    "TxnDate": "2026-09-19",
+    "DueDate": "2026-10-03",
+    "CustomerRef": { "value": "11", "name": "Beaumont County Circuit Court" },
+    "Line": [
+      { "Amount": 555.00, "Description": "Court deposition transcript - certified, 111 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 555.00,
+    "Balance": 555.00,
+    "Status": "Open"
+  },
+  {
+    "Id": "5021",
+    "DocNumber": "INV-2026-0924",
+    "TxnDate": "2026-09-24",
+    "DueDate": "2026-10-08",
+    "CustomerRef": { "value": "9", "name": "Sterling & Park LLP" },
+    "Line": [
+      { "Amount": 625.00, "Description": "Deposition transcript - certified copy, 125 pages", "SalesItemLineDetail": { "ItemRef": { "name": "Deposition Transcript Services" } } }
+    ],
+    "TotalAmt": 625.00,
+    "Balance": 625.00,
+    "Status": "Open"
+  }
+]

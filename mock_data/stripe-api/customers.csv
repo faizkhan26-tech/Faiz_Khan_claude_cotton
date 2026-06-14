@@ -1,0 +1,7 @@
+id,name,email,description,currency,delinquent,balance,created,phone
+cus_SA01,Tidewater Craft Co,orders@tidewatercraft.com,Online craft marketplace buyer,usd,false,0,1756339200,(757) 555-0410
+cus_SA02,Blue Ridge Print Shop,hello@blueridgeprint.com,Print-on-demand customer,usd,false,0,1758067200,(540) 555-0233
+cus_SA03,Maple Lane Bakery,info@maplelanebakery.com,Subscription box customer,usd,false,0,1759276800,(804) 555-0719
+cus_SA04,Cardinal Roasters,support@cardinalroasters.com,Coffee subscription,usd,false,0,1760140800,(804) 555-0822
+cus_SA05,Old Dominion Outfitters,sales@odoutfitters.com,Apparel buyer,usd,false,0,1761004800,(757) 555-0944
+cus_SA06,Fox Hollow Pottery,studio@foxhollowpottery.com,Handmade goods buyer,usd,false,0,1761868800,(434) 555-0157

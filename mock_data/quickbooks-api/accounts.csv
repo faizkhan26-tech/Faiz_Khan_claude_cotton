@@ -1,0 +1,8 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+1,Operating Checking,Bank,Checking,8420.55,true,Asset,Heritage Community Bank operating account
+2,Freelance Income,Income,ServiceFeeIncome,0.00,true,Revenue,Deposition reporting income through Dominion
+3,Accounts Receivable,Accounts Receivable,AccountsReceivable,2430.00,true,Asset,Outstanding deposition invoices
+4,Office Supplies,Expense,SuppliesMaterials,0.00,true,Expense,"Steno paper, ink, and ergonomic supplies"
+5,Software Subscriptions,Expense,DuesSubscriptions,0.00,true,Expense,Realtime reporting software and cloud storage
+6,Estimated Taxes,Expense,TaxesPaid,0.00,true,Expense,Quarterly estimated tax set-aside
+7,Mileage and Travel,Expense,Travel,0.00,true,Expense,Courthouse and deposition travel

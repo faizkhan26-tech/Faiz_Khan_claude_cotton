@@ -1,0 +1,13 @@
+invoice_id,invoice_number,type,contact_id,contact_name,date,due_date,status,line_amount_types,sub_total,total_tax,total,amount_due,amount_paid,currency_code,reference
+XI-001,BILL-7741,ACCPAY,CN-001,Greenleaf Garden Supply,2026-09-04,2026-09-18,PAID,Exclusive,128.40,7.70,136.10,0.00,136.10,USD,Fall amendments
+XI-002,BILL-7742,ACCPAY,CN-002,Riverbend Office Products,2026-09-09,2026-09-23,PAID,Exclusive,94.25,5.66,99.91,0.00,99.91,USD,Steno paper and ink
+XI-003,BILL-7743,ACCPAY,CN-005,Henrico County Utilities,2026-09-12,2026-09-26,PAID,Exclusive,285.00,0.00,285.00,0.00,285.00,USD,September utilities
+XI-004,BILL-7744,ACCPAY,CN-007,Cardinal Insurance Group,2026-09-15,2026-09-29,AUTHORISED,Exclusive,195.00,0.00,195.00,195.00,0.00,USD,Auto policy
+XI-005,BILL-7745,ACCPAY,CN-004,Brookfield Pharmacy,2026-09-19,2026-10-03,PAID,Exclusive,42.10,0.00,42.10,0.00,42.10,USD,Prescription
+XI-006,BILL-7746,ACCPAY,CN-006,Virginia Nursery Co,2026-09-21,2026-10-05,AUTHORISED,Exclusive,88.00,5.28,93.28,93.28,0.00,USD,Bare-root roses
+XI-007,INV-3301,ACCREC,CN-008,Grace Community Church,2026-09-06,2026-09-20,PAID,Exclusive,150.00,0.00,150.00,0.00,150.00,USD,Sunday school printing reimbursement
+XI-008,INV-3302,ACCREC,CN-009,Henrico Quilt Guild,2026-09-22,2026-10-06,AUTHORISED,Exclusive,75.00,0.00,75.00,75.00,0.00,USD,Workshop materials
+XI-009,BILL-7747,ACCPAY,CN-001,Greenleaf Garden Supply,2026-08-14,2026-08-28,PAID,Exclusive,212.30,12.74,225.04,0.00,225.04,USD,Soil test kits
+XI-010,BILL-7748,ACCPAY,CN-002,Riverbend Office Products,2026-08-20,2026-09-03,PAID,Exclusive,61.00,3.66,64.66,0.00,64.66,USD,Toner
+XI-011,BILL-7749,ACCPAY,CN-003,Heritage Community Bank,2026-09-01,2026-09-01,PAID,Exclusive,12.00,0.00,12.00,0.00,12.00,USD,Account fee
+XI-012,BILL-7750,ACCPAY,CN-005,Henrico County Utilities,2026-08-12,2026-08-26,PAID,Exclusive,278.50,0.00,278.50,0.00,278.50,USD,August utilities

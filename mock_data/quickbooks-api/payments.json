@@ -1,0 +1,82 @@
+[
+  {
+    "Id": "4001",
+    "TxnDate": "2026-07-25",
+    "CustomerRef": { "value": "1", "name": "Marsh & Tilden LLP" },
+    "TotalAmt": 620.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5001", "TxnType": "Invoice" } ], "Amount": 620.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-07-25"
+  },
+  {
+    "Id": "4002",
+    "TxnDate": "2026-09-02",
+    "CustomerRef": { "value": "3", "name": "Caldwell County Circuit Court" },
+    "TotalAmt": 540.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5002", "TxnType": "Invoice" } ], "Amount": 540.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-09-02"
+  },
+  {
+    "Id": "4003",
+    "TxnDate": "2026-05-01",
+    "CustomerRef": { "value": "6", "name": "Whitfield & Barr LLP" },
+    "TotalAmt": 640.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5007", "TxnType": "Invoice" } ], "Amount": 640.00 } ],
+    "PrivateNote": "Prior period"
+  },
+  {
+    "Id": "4004",
+    "TxnDate": "2026-05-22",
+    "CustomerRef": { "value": "7", "name": "Sutter & Klein LLP" },
+    "TotalAmt": 710.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5008", "TxnType": "Invoice" } ], "Amount": 710.00 } ],
+    "PrivateNote": "Prior period"
+  },
+  {
+    "Id": "4005",
+    "TxnDate": "2026-07-22",
+    "CustomerRef": { "value": "9", "name": "Sterling & Park LLP" },
+    "TotalAmt": 480.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5010", "TxnType": "Invoice" } ], "Amount": 480.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-07-22"
+  },
+  {
+    "Id": "4006",
+    "TxnDate": "2026-08-19",
+    "CustomerRef": { "value": "11", "name": "Beaumont County Circuit Court" },
+    "TotalAmt": 430.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5012", "TxnType": "Invoice" } ], "Amount": 430.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-08-19"
+  },
+  {
+    "Id": "4007",
+    "TxnDate": "2026-09-01",
+    "CustomerRef": { "value": "12", "name": "Ferraro & Tan LLP" },
+    "TotalAmt": 615.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5013", "TxnType": "Invoice" } ], "Amount": 615.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-09-01"
+  },
+  {
+    "Id": "4008",
+    "TxnDate": "2026-07-30",
+    "CustomerRef": { "value": "10", "name": "Okonkwo Legal Group" },
+    "TotalAmt": 645.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5016", "TxnType": "Invoice" } ], "Amount": 645.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-07-30"
+  },
+  {
+    "Id": "4009",
+    "TxnDate": "2026-08-24",
+    "CustomerRef": { "value": "9", "name": "Sterling & Park LLP" },
+    "TotalAmt": 510.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5017", "TxnType": "Invoice" } ], "Amount": 510.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-08-24"
+  },
+  {
+    "Id": "4010",
+    "TxnDate": "2026-09-15",
+    "CustomerRef": { "value": "13", "name": "Delgado Mediation Services" },
+    "TotalAmt": 470.00,
+    "Line": [ { "LinkedTxn": [ { "TxnId": "5019", "TxnType": "Invoice" } ], "Amount": 470.00 } ],
+    "PrivateNote": "Dominion ACH batch 2026-09-15"
+  }
+]

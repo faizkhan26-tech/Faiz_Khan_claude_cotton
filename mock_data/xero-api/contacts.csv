@@ -1,0 +1,10 @@
+contact_id,name,first_name,last_name,email,is_customer,is_supplier,status,account_number
+CN-001,Greenleaf Garden Supply,,,orders@greenleafsupply.com,false,true,ACTIVE,SUP-1001
+CN-002,Riverbend Office Products,,,billing@riverbendoffice.com,false,true,ACTIVE,SUP-1002
+CN-003,Heritage Community Bank,,,service@heritagecommunity.com,false,true,ACTIVE,SUP-1003
+CN-004,Brookfield Pharmacy,,,accounts@brookfieldpharmacy.com,false,true,ACTIVE,SUP-1004
+CN-005,Henrico County Utilities,,,billing@henricoutilities.gov,false,true,ACTIVE,SUP-1005
+CN-006,Virginia Nursery Co,,,sales@virginianursery.com,false,true,ACTIVE,SUP-1006
+CN-007,Cardinal Insurance Group,,,policy@cardinalins.com,false,true,ACTIVE,SUP-1007
+CN-008,Grace Community Church,,,office@gracecommunity.org,true,false,ACTIVE,CUS-2001
+CN-009,Henrico Quilt Guild,,,treasurer@henricoquiltguild.org,true,false,ACTIVE,CUS-2002

@@ -1,0 +1,15 @@
+Id,DisplayName,GivenName,FamilyName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,Job,Notes
+1,Marsh & Tilden LLP,,,Marsh & Tilden LLP,billing@marshtilden.com,(804) 555-0420,1200 E Cary St,Richmond,VA,23219,0.00,true,false,Litigation firm - recurring deposition coverage
+2,Pendleton & Roe LLP,,,Pendleton & Roe LLP,ap@pendletonroe.com,(804) 555-0455,901 E Byrd St,Richmond,VA,23219,0.00,true,false,Deposition coverage - agency billed
+3,Caldwell County Circuit Court,,,Caldwell County Circuit Court,reporting@caldwellcourt.gov,(804) 555-0188,500 Court St,Caldwell,VA,23030,0.00,true,false,Court deposition transcripts
+4,Halloran & Voss LLP,,,Halloran & Voss LLP,billing@halloranvoss.com,(804) 555-0473,1051 E Main St,Richmond,VA,23219,760.00,true,false,Corrected invoice on file
+5,Marsh & Tilton LLP,,,Marsh & Tilton LLP,info@marshtilton.com,(804) 555-0911,77 W Broad St,Richmond,VA,23220,0.00,true,false,Wills and estates - no depositions booked
+6,Whitfield & Barr LLP,,,Whitfield & Barr LLP,ar@whitfieldbarr.com,(804) 555-0204,3100 W Broad St,Richmond,VA,23230,0.00,true,false,Prior engagement
+7,Sutter & Klein LLP,,,Sutter & Klein LLP,billing@sutterklein.com,(757) 555-0331,222 Granby St,Norfolk,VA,23510,0.00,true,false,Prior engagement
+8,Ramsey County Circuit Court,,,Ramsey County Circuit Court,clerk@ramseycourt.gov,(540) 555-0266,18 Main St,Ramsey,VA,24011,0.00,true,false,Prior engagement
+9,Sterling & Park LLP,,,Sterling & Park LLP,accounts@sterlingpark.com,(804) 555-0512,8 N 6th St,Richmond,VA,23219,0.00,true,false,Civil litigation
+10,Okonkwo Legal Group,,,Okonkwo Legal Group,billing@okonkwolegal.com,(804) 555-0537,4400 Forest Hill Ave,Richmond,VA,23225,0.00,true,false,Family law
+11,Beaumont County Circuit Court,,,Beaumont County Circuit Court,reporting@beaumontcourt.gov,(434) 555-0149,9 Court Sq,Beaumont,VA,24501,0.00,true,false,Court transcripts
+12,Ferraro & Tan LLP,,,Ferraro & Tan LLP,ap@ferrarotan.com,(804) 555-0578,1801 Bayberry Ct,Richmond,VA,23226,0.00,true,false,Insurance defense
+13,Delgado Mediation Services,,,Delgado Mediation Services,billing@delgadomediation.com,(804) 555-0603,2120 E Franklin St,Richmond,VA,23223,0.00,true,false,Mediation transcripts
+14,Ashby & Crane LLP,,,Ashby & Crane LLP,accounts@ashbycrane.com,(757) 555-0388,150 Boush St,Norfolk,VA,23510,0.00,true,false,Commercial litigation

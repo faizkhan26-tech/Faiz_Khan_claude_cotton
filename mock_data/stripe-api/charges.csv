@@ -1,0 +1,9 @@
+id,customer,amount,currency,status,paid,refunded,amount_refunded,description,payment_intent,created
+ch_SA001,cus_SA01,2495,usd,succeeded,true,false,0,Craft marketplace order,pi_SA001,1759363200
+ch_SA002,cus_SA02,4900,usd,succeeded,true,false,0,Print order - flyers,pi_SA002,1759449600
+ch_SA003,cus_SA03,3200,usd,succeeded,true,false,0,Monthly subscription box,pi_SA003,1759536000
+ch_SA004,cus_SA04,1800,usd,succeeded,true,false,0,Coffee subscription renewal,pi_SA004,1759622400
+ch_SA005,cus_SA05,7350,usd,succeeded,true,false,0,Apparel order,pi_SA005,1759708800
+ch_SA006,cus_SA06,4125,usd,succeeded,true,false,0,Pottery set,pi_SA006,1759795200
+ch_SA007,cus_SA02,2600,usd,refunded,true,true,2600,Print order - cancelled,pi_SA007,1759881600
+ch_SA008,cus_SA03,3200,usd,succeeded,true,false,0,Monthly subscription box,pi_SA008,1759968000

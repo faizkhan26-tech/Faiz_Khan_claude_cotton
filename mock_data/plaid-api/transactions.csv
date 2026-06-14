@@ -1,0 +1,15 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+txn_001,acc_chk_001,-1280.00,USD,2026-09-01,Mortgage Payment,Heritage Community Bank,"Payment, Mortgage",false,online
+txn_002,acc_chk_001,1160.00,USD,2026-09-02,Dominion Court Reporters ACH,Dominion Court Reporters,"Transfer, Deposit",false,other
+txn_003,acc_chk_001,-285.00,USD,2026-09-12,Henrico Utilities,Henrico County Utilities,"Service, Utilities",false,online
+txn_004,acc_chk_001,-118.44,USD,2026-09-13,Kroger,Kroger,"Shops, Groceries",false,in store
+txn_005,acc_chk_001,-385.00,USD,2026-09-15,Honda Financial Services,Honda Financial,"Payment, Loan",false,online
+txn_006,acc_chk_001,-45.20,USD,2026-09-16,Shell,Shell,"Travel, Gas Stations",false,in store
+txn_007,acc_chk_001,-450.00,USD,2026-09-07,Grace Community Church Tithe,Grace Community Church,"Transfer, Donation",false,online
+txn_008,acc_chk_001,795.00,USD,2026-09-08,Dominion Court Reporters ACH,Dominion Court Reporters,"Transfer, Deposit",false,other
+txn_009,acc_chk_001,-62.13,USD,2026-09-18,Lowes,Lowes,"Shops, Hardware",false,in store
+txn_010,acc_chk_001,-25.00,USD,2026-09-20,Netflix,Netflix,"Service, Subscription",false,online
+txn_011,acc_chk_001,-88.00,USD,2026-09-21,Virginia Nursery Co,Virginia Nursery,"Shops, Garden",false,online
+txn_012,acc_sav_001,800.00,USD,2026-09-25,Transfer to Savings,Heritage Community Bank,"Transfer, Internal",false,online
+txn_013,acc_chk_001,-140.00,USD,2026-09-22,Henrico Home Aide Contribution,Riverside Home Care,"Service, Healthcare",false,online
+txn_014,acc_chk_001,925.00,USD,2026-09-29,Dominion Court Reporters ACH,Dominion Court Reporters,"Transfer, Deposit",false,other

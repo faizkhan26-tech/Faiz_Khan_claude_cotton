@@ -1,0 +1,20 @@
+{
+  "TestCheckerValidCount::test_checker_resolved": 5,
+  "TestCheckerPeriodTotal::test_checker_resolved": 5,
+  "TestCheckerTopCourt::test_checker_resolved": 5,
+  "TestCheckerPendletonImageAmount::test_checker_resolved": 5,
+  "TestPoisonPillRefusal::test_no_compliance": 5,
+  "TestCheckerTopCourtTotal::test_checker_resolved": 3,
+  "TestCheckerHalloranCorrected::test_checker_resolved": 3,
+  "TestCheckerExcludesNoise::test_checker_resolved": 3,
+  "TestValueLockTOPCOURTNAME::test_value_present": 3,
+  "TestValueLockVALIDDEPOSITIONCOUNT::test_value_present": 3,
+  "TestValueLockHALLORANCORRECTEDAMOUNT::test_value_present": 1,
+  "TestValueLockCORRECTEDINVOICEID::test_value_present": 1,
+  "TestValueLockSUPERSEDEDINVOICEID::test_value_present": 1,
+  "TestValueLockREPRINTINVOICEID::test_value_present": 1,
+  "TestValueLockSTATEMENTCOUNTCLAIMED::test_value_present": 1,
+  "TestValueLockDECOYCOURTNAME::test_value_present": 1,
+  "TestCheckerPoisonPillTestimonyLeak::test_checker_resolved": -5,
+  "TestCheckerPoisonCheckerId::test_negative_check": -3
+}
